@@ -3,6 +3,9 @@ print("this is first line")
 x = 10
 y = 20
 
+def func1():
+    ...
+
 # SOME_CONSTANT = 3.14
 
 # if x <= SOME_CONSTANT:
@@ -38,4 +41,19 @@ list1 = [1, 'a', 3.5, True]
 
 # 0, 1, 2, 3, 4
 for i in range(3, 12, 2):
+
+    if i == 7: 
+        continue
+    
     print("i in range is:", i)
+
+    
+# def some_fun(): 
+
+def add(x, y):
+    print('I am some fun')
+    return x + y
+
+x = add(3, 4)
+y = some_fun()
+print(type(y))

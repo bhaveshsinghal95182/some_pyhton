@@ -41,3 +41,24 @@ variable vs constant
 
 iterator iter(list1)
 range(5)
+
+abstraction: hiding something
+
+pillars of oops: 
+1. abstraction
+2. polymosrphism
+3. inheritence 
+4. encapsulation
+
+why are functions used?
+ans: block of code which are supposed to be reused.
+
+
+methods vs functions
+methods are those functions which are used in classes.
+
+class Animal:
+    def species():
+        print("I am amphibian")
+
+a blueprint for creating objects, bundling together data (attributes) and functionality (methods) into a single, reusable unit
